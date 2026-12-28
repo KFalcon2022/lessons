@@ -129,6 +129,4 @@ drop index ix_passenger_last_purchase_hash;
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

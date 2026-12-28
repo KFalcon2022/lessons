@@ -156,6 +156,4 @@ Summary: 90 years, 5 months, 22 days, 17 hours 24 minutes 4 seconds
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

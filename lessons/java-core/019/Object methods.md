@@ -158,6 +158,4 @@ junior-специалистов. А иногда и не только им.
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

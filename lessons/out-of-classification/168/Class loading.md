@@ -387,6 +387,4 @@ Class Loader'ов нужна для корректной конфигураци�
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

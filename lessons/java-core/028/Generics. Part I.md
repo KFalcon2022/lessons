@@ -207,6 +207,4 @@ Java. Созданы они были еще для псевдопараметр�
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

@@ -577,6 +577,4 @@ Jakarta EE для описанных целей существует аннот�
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

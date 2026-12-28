@@ -387,6 +387,4 @@ _«Это %тип животного%, он (она) говорит %резул�
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

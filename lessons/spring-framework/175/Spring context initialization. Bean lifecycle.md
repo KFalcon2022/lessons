@@ -968,6 +968,4 @@ init-метода, мы создаем ситуацию, когда де-фак�
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

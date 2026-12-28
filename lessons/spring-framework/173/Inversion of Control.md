@@ -403,6 +403,4 @@ Java API и обрастать деталями в следующих стать
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

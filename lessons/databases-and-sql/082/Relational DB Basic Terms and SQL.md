@@ -165,6 +165,4 @@ junior'у и, в большинстве случаев, middle'у. Но рано
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

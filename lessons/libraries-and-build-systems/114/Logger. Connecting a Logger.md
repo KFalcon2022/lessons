@@ -235,6 +235,4 @@ private final static Logger log = LogManager.getLogger(Main.class);
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

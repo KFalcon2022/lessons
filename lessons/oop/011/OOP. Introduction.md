@@ -116,6 +116,4 @@ Java, наш код можно, в какой-то степени, считат�
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

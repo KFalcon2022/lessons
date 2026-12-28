@@ -160,6 +160,4 @@ select * from passenger where (first_name = 'Ivan' and birth_date < '2000-01-01'
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

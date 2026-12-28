@@ -523,6 +523,4 @@ Persistence Provider'ов или непосредственно баз данн�
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

@@ -151,6 +151,4 @@ synchronized-методов, для одного объекта в единиц�
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

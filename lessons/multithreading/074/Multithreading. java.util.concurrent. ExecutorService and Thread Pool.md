@@ -172,6 +172,4 @@ var futureResult = Executors.newFixedThreadPool(1) // Создание пула.
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

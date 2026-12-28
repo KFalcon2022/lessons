@@ -199,6 +199,4 @@ JSTL - более продвинутая спецификация, расшир�
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

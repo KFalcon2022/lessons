@@ -754,6 +754,4 @@ select new com.walking.jpa.CarCountByNumber(с.number, count(c)) from CarEntity 
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

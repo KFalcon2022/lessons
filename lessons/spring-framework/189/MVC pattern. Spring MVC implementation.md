@@ -246,6 +246,4 @@ WebSocket, long polling и иных схожих инструментов, а т
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

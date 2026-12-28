@@ -273,6 +273,4 @@ PK и FK. Также добавьте их для остальных табли�
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

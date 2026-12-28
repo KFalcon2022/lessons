@@ -265,6 +265,4 @@ select * from passenger where first_name = 'Ivan' and last_name = 'Ivanov'' or '
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

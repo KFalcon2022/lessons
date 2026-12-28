@@ -856,6 +856,4 @@ List<Address> addresses = em.createQuery("select p.address from PersonEntity p",
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

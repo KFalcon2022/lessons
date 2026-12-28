@@ -123,6 +123,4 @@ select count(*), male from passenger where last_purchase is not null group by ma
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

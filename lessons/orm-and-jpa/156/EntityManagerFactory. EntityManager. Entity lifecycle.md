@@ -762,6 +762,4 @@ List<Long> ids = em.createNativeQuery("select id from person", Long.class)
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

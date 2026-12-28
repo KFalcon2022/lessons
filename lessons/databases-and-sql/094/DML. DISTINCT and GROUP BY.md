@@ -163,6 +163,4 @@ select distinct on (first_name, last_name) first_name, last_name from passenger;
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

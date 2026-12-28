@@ -432,7 +432,5 @@ SIM-карте или предоставленному заранее списк
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**
 

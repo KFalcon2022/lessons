@@ -261,6 +261,4 @@ GoF) и их книга "Design Patterns: Elements of Reusable Object-Oriented S
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

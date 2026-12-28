@@ -701,6 +701,4 @@ legacy-кода. Если у вас есть необходимость восп
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

@@ -211,6 +211,4 @@ Java имеет ряд тонкостей. Чему и будет посвяще
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

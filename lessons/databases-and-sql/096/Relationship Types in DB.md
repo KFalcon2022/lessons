@@ -101,6 +101,4 @@ M2O связь со второй - вторая таблица.
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

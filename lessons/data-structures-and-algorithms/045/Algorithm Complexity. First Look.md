@@ -156,6 +156,4 @@ Java-разработке, поскольку дефицита памяти на
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

@@ -124,6 +124,4 @@ P.s. Если есть техпис или бизнес-аналитик, кот
 
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

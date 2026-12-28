@@ -138,6 +138,4 @@ select setval('limited_sequence', 140, true);
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

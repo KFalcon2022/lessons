@@ -256,6 +256,4 @@ not ('1989-07-02'::date, '1990-07-02') overlaps ('1990-07-02', '1993-07-02')
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

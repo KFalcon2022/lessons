@@ -152,6 +152,4 @@ TreeSet): [ссылка](https://metanit.com/java/tutorial/5.5.php).
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

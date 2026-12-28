@@ -219,6 +219,4 @@ refresh materialized view male_adult_passengers_full_name_materialized
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

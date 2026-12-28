@@ -246,6 +246,4 @@ var i = List.of(1, 2, 3)
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

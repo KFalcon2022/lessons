@@ -343,6 +343,4 @@ JPA диктуются именно JPA и провайдером. Но имен
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

@@ -93,6 +93,4 @@ PL/SQL и иных средствах, так и погружаясь в тем�
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

@@ -209,6 +209,4 @@ alter table t1 add constraint example_foreign_key foreign key (b, c) references 
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

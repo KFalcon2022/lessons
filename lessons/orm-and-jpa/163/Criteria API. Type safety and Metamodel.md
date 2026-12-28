@@ -438,6 +438,4 @@ List<CarEntity> cars = em.createQuery(query)
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

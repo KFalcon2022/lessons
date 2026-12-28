@@ -369,6 +369,4 @@ System.out.println("Hi from main thread!");
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

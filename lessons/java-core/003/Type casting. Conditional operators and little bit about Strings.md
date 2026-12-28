@@ -171,6 +171,4 @@ UTF-кодировки и их альтернативы). И эти коды, в
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

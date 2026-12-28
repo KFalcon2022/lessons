@@ -211,6 +211,4 @@ Gradle - из-за этого тяжело давать информацию, к
 > 
 > Канал: https://t.me/ViamSupervadetVadens
 > 
-> Мой тг: https://t.me/ironicMotherfucker
-> 
 > **Дорогу осилит идущий!**

@@ -509,6 +509,4 @@ Lombok - не слишком сложный в освоении, но полез
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

@@ -102,6 +102,4 @@ Java-разработчика. Для этого, в том числе, стои
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

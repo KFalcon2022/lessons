@@ -336,6 +336,4 @@ _Примечание_: для _задач 1 и 2_ в рамках отладк�
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

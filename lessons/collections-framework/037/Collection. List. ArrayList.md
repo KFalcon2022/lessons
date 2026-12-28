@@ -153,6 +153,4 @@ _Опциональное условие_: замените `ArrayList` на `Ve
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

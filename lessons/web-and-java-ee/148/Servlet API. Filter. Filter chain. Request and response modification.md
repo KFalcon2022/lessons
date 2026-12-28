@@ -573,6 +573,4 @@ Servlet API само по себе. В том или ином виде это р
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

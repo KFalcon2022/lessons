@@ -1169,7 +1169,5 @@ Jackson. И держать в голове, что в этой библиоте�
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**
 

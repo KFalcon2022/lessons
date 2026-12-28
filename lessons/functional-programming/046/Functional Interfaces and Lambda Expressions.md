@@ -270,6 +270,4 @@ cars.sort(Comparator.comparing(o -> o.getIdentifier().getNumber()));
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

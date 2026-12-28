@@ -174,6 +174,4 @@ Java инструментом в подобных ситуациях высту�
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

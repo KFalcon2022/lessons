@@ -219,6 +219,4 @@ Analyst’а сильно зависит от домена конкретног�
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

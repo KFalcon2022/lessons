@@ -144,6 +144,4 @@ ended queue, **дек**) является частным случаем двус
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

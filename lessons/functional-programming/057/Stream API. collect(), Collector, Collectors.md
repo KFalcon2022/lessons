@@ -885,6 +885,4 @@ _Здесь и далее_: допустимо ограничиться обоз
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

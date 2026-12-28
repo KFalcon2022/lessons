@@ -345,6 +345,4 @@ Map<Integer, List<Employee>> getEmployeesByAge(Company company) {
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

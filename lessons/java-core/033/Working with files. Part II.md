@@ -136,6 +136,4 @@ Java с использованием `java.io`. Эти подходы, как в
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

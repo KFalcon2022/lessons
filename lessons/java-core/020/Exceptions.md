@@ -333,6 +333,4 @@ middle-специалистов несколько лет назад. Не зн�
 >
 > Канал: https://t.me/ViamSupervadetVadens
 >
-> Мой тг: https://t.me/ironicMotherfucker
->
 > **Дорогу осилит идущий!**

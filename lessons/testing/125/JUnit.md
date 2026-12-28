@@ -664,6 +664,4 @@ JUnit - точно не самый сложный фреймворк в Java. И
 > 
 > Канал: https://t.me/ViamSupervadetVadens
 > 
-> Мой тг: https://t.me/ironicMotherfucker
-> 
 > **Дорогу осилит идущий!**
